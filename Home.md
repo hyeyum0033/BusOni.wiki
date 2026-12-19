@@ -1,3 +1,80 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>🚍 버스오니 공식 Wiki</span></h1><p><strong><span>BusOni Official Wiki</span></strong></p><p><span>버스오니 공식 Wiki에 오신 것을 환영합니다.</span></p><p><span>이곳에서는 버스오니의 기능, 사용 방법, 서비스 지원 범위, 소프트웨어 업데이트 및 운영 정책에 관한 정보를 제공합니다.</span></p><h2><span>📖 버스오니 소개</span></h2><p><span>버스오니(BusOni)는 MingSoft에서 독립적으로 개발 및 운영하는 Android 대중교통 정보 애플리케이션입니다.</span></p><p><span>공공데이터 Open API를 기반으로 실시간 버스 도착정보, 차량 위치, 노선 및 정류소 정보 등을 제공합니다.</span></p><h2><span>🛡️ 핵심 운영 원칙</span></h2><p><span>버스오니는 다음과 같은 운영 원칙을 지향합니다.</span></p><ul><li><p><strong><span>무가입</span></strong><span> — 별도의 회원가입 및 로그인 불필요</span></p></li><li><p><strong><span>무광고</span></strong><span> — 광고 없는 사용자 환경</span></p></li><li><p><strong><span>무구독</span></strong><span> — 유료 구독 및 유료 기능 미도입</span></p></li><li><p><strong><span>온디바이스</span></strong><span> — 사용자 설정 및 개인 데이터의 기기 내 관리</span></p></li><li><p><strong><span>독립 배포</span></strong><span> — GitHub Releases 기반 소프트웨어 배포</span></p></li><li><p><strong><span>제조사 독립성</span></strong><span> — 특정 스마트폰 제조사에 종속되지 않는 Android 환경 지원</span></p></li></ul><h2><span>📚 문서 목차</span></h2><h3><span>시작하기</span></h3><ul><li><p><span>[[버스오니 소개]]</span></p></li><li><p><span>[[지원 기기 및 시스템 요구사항]]</span></p></li><li><p><span>[[다운로드 및 설치]]</span></p></li><li><p><span>[[Google Play 프로텍트 안내]]</span></p></li></ul><h3><span>사용자 매뉴얼</span></h3><ul><li><p><span>[[버스 및 정류소 검색]]</span></p></li><li><p><span>[[실시간 버스 도착정보]]</span></p></li><li><p><span>[[실시간 버스 위치정보]]</span></p></li><li><p><span>[[즐겨찾기]]</span></p></li><li><p><span>[[승차 및 하차 알림]]</span></p></li><li><p><span>[[한강버스]]</span></p></li></ul><h3><span>서비스 지원</span></h3><ul><li><p><span>[[서비스 지원 지역]]</span></p></li><li><p><span>[[버스 유형 및 분류]]</span></p></li><li><p><span>[[공공데이터 출처]]</span></p></li><li><p><span>[[서비스 이용 제한사항]]</span></p></li></ul><h3><span>소프트웨어 관리</span></h3><ul><li><p><span>[[소프트웨어 업데이트]]</span></p></li><li><p><span>[[이전 버전 설치]]</span></p></li><li><p><span>[[APK 무결성 및 서명 검증]]</span></p></li><li><p><span>[[실험실]]</span></p></li></ul><h3><span>운영 정책</span></h3><ul><li><p><span>[[개발 및 운영 정책]]</span></p></li><li><p><span>[[개인정보 처리방침]]</span></p></li><li><p><span>[[소프트웨어 배포 정책]]</span></p></li><li><p><span>[[오류 제보 및 기능 건의]]</span></p></li></ul><h3><span>기타</span></h3><ul><li><p><span>[[자주 묻는 질문]]</span></p></li><li><p><span>[[개발 연혁]]</span></p></li><li><p><span>[[버전별 변경사항]]</span></p></li></ul><h2><span>
+# 🚍 버스오니 공식 Wiki
+
+**BusOni Official Wiki**
+
+버스오니 공식 Wiki에 오신 것을 환영합니다.
+
+이곳에서는 버스오니의 기능, 사용 방법, 서비스 지원 범위, 소프트웨어 업데이트 및 운영 정책에 관한 정보를 제공합니다.
+
+## 📖 버스오니 소개
+
+버스오니(BusOni)는 MingSoft에서 독립적으로 개발 및 운영하는 Android 대중교통 정보 애플리케이션입니다.
+
+공공데이터 Open API를 기반으로 실시간 버스 도착정보, 차량 위치, 노선 및 정류소 정보 등을 제공합니다.
+
+## 🛡️ 핵심 운영 원칙
+
+버스오니는 다음과 같은 핵심 운영 원칙을 준수합니다.
+
+- **무가입** — 별도의 회원가입 및 로그인 불필요
+- **무광고** — 광고 없는 사용자 환경
+- **무구독** — 유료 구독 및 유료 기능 미도입
+- **온디바이스** — 사용자 설정 및 개인 데이터의 기기 내 관리
+- **독립 배포** — GitHub Releases 기반 소프트웨어 배포
+- **제조사 독립성** — 특정 스마트폰 제조사에 종속되지 않는 Android 환경 지원
+
+## 📚 문서 목차
+
+### 시작하기
+
+- [[버스오니 소개]]
+- [[지원 기기 및 시스템 요구사항]]
+- [[다운로드 및 설치]]
+- [[Google Play 프로텍트 안내]]
+
+### 사용자 매뉴얼
+
+- [[버스 및 정류소 검색]]
+- [[실시간 버스 도착정보]]
+- [[실시간 버스 위치정보]]
+- [[즐겨찾기]]
+- [[승차 및 하차 알림]]
+
+### 서비스 지원
+
+- [[서비스 지원 지역]]
+- [[버스 유형 및 분류]]
+- [[공공데이터 출처]]
+- [[서비스 이용 제한사항]]
+
+### 소프트웨어 관리
+
+- [[소프트웨어 업데이트]]
+- [[이전 버전 설치]]
+- [[APK 무결성 및 서명 검증]]
+- [[실험실]]
+
+### 운영 정책
+
+- [[개발 및 운영 정책]]
+- [[소프트웨어 배포 정책]]
+
+### 약관 및 고객지원
+
+- [[서비스 이용약관]]
+- [[개인정보 처리방침]]
+- [[자주 묻는 질문]]
+- [[오류 제보 및 기능 건의]]
+
+### 기타
+
+- [[개발 연혁]]
+- [[버전별 변경사항]]
+
+---
+
+**회원가입 없이, 광고 없이, 구독 없이.**
+
+BusOni · Developed by MingSoft
+
+Copyright © 2026 MingSoft. All rights reserved.
